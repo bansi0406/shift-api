@@ -1,0 +1,9 @@
+$kind: http-request
+name: "Report: fill rate"
+url: "{{baseUrl}}/reports/fill-rate"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 11000

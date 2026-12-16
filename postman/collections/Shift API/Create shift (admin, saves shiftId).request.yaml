@@ -1,0 +1,26 @@
+$kind: http-request
+url: "{{baseUrl}}/shifts"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "client": "Acme",
+      "title": "Warehouse help",
+      "startTime": "2027-01-10T09:00:00Z",
+      "endTime": "2027-01-10T17:00:00Z",
+      "capacity": 1
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      const data = pm.response.json();
+      if (data.shift) pm.collectionVariables.set('shiftId', data.shift._id);
+    language: text/javascript
+order: 6000

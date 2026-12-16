@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/bookings/my"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{workerToken}}"
+order: 9000

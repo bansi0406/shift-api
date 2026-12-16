@@ -1,0 +1,9 @@
+$kind: http-request
+name: "Report: cancellations per week"
+url: "{{baseUrl}}/reports/cancellations-per-week"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 13000

@@ -1,0 +1,9 @@
+$kind: http-request
+name: "Report: worker pay"
+url: "{{baseUrl}}/reports/worker-pay"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 12000

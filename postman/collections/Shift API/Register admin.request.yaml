@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/register"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Admin",
+      "email": "admin@test.com",
+      "password": "123456",
+      "role": "admin",
+      "adminKey": "my-secret-admin-key"
+    }
+order: 2000

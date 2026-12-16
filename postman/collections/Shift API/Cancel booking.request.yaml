@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/bookings/{{bookingId}}"
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{workerToken}}"
+order: 10000
